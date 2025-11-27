@@ -1,0 +1,180 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "nombre": "Laptop Lenovo ThinkPad X1",
+      "precio": 1299,
+      "stock": 15,
+      "categoria": "Electronica",
+      "descripcion": "Ultrabook ligera con procesador Intel i7, 16GB RAM y SSD de 512GB."
+    },
+    {
+      "id": "2",
+      "nombre": "Auriculares Sony WH-1000XM5",
+      "precio": 349,
+      "stock": 30,
+      "categoria": "Audio",
+      "descripcion": "Auriculares inalámbricos con cancelación de ruido líder en la industria."
+    },
+    {
+      "id": "3",
+      "nombre": "Cafetera Nespresso Vertuo",
+      "precio": 19,
+      "stock": 10,
+      "categoria": "",
+      "descripcion": "Cafetera automática para cápsulas Nespresso, con múltiples tamaños de taza."
+    },
+    {
+      "id": "4",
+      "nombre": "Silla ergonómica Herman Miller Aeron",
+      "precio": 1299,
+      "stock": 5,
+      "categoria": "Muebles",
+      "descripcion": "Silla de oficina ergonómica con soporte lumbar ajustable y diseño icónico."
+    },
+    {
+      "id": "5",
+      "nombre": "Smartphone Samsung Galaxy S24",
+      "precio": 999,
+      "stock": 25,
+      "categoria": "Electronica",
+      "descripcion": "Teléfono inteligente con pantalla AMOLED de 6.8 pulgadas y cámara de 200MP."
+    },
+    {
+      "id": "6",
+      "nombre": "Tablet Apple iPad Pro 12.9",
+      "precio": 1099,
+      "stock": 18,
+      "categoria": "Electronica",
+      "descripcion": "Pantalla Liquid Retina XDR, chip M2 y compatibilidad con Apple Pencil."
+    },
+    {
+      "id": "7",
+      "nombre": "Monitor LG UltraGear 27''",
+      "precio": 499,
+      "stock": 3,
+      "categoria": "Electronica",
+      "descripcion": "Monitor gaming 4K con tasa de refresco de 144Hz y soporte HDR."
+    },
+    {
+      "id": "8",
+      "nombre": "Teclado mecánico Keychron K2",
+      "precio": 89,
+      "stock": 500,
+      "categoria": "Accesorios",
+      "descripcion": "Teclado compacto inalámbrico con switches intercambiables y retroiluminación RGB."
+    },
+    {
+      "id": "9",
+      "nombre": "Mouse Logitech MX Master 3S",
+      "precio": 119.99,
+      "stock": 35,
+      "categoria": "Accesorios",
+      "descripcion": "Ratón ergonómico con desplazamiento electromagnético y batería recargable."
+    },
+    {
+      "id": "10",
+      "nombre": "Smartwatch Garmin Fenix 7",
+      "precio": 699.99,
+      "stock": 22,
+      "categoria": "Wearables",
+      "descripcion": "Reloj multideporte con GPS, métricas avanzadas y resistencia al agua."
+    },
+    {
+      "id": "11",
+      "nombre": "Cámara Canon EOS R6",
+      "precio": 2499,
+      "stock": 2,
+      "categoria": "Fotografia",
+      "descripcion": "Cámara mirrorless full-frame con estabilización de imagen y grabación 4K."
+    },
+    {
+      "id": "12",
+      "nombre": "Consola PlayStation 5",
+      "precio": 499,
+      "stock": 50,
+      "categoria": "Videojuegos",
+      "descripcion": "Consola de última generación con SSD ultrarrápido y soporte para juegos en 4K."
+    },
+    {
+      "id": "13",
+      "nombre": "Xbox Series X",
+      "precio": 499.99,
+      "stock": 45,
+      "categoria": "Videojuegos",
+      "descripcion": "Consola de Microsoft con potencia de 12 teraflops y retrocompatibilidad."
+    },
+    {
+      "id": "14",
+      "nombre": "Bicicleta Specialized Rockhopper",
+      "precio": 899.99,
+      "stock": 10,
+      "categoria": "Deportes",
+      "descripcion": "Bicicleta de montaña con cuadro de aluminio y suspensión delantera."
+    },
+    {
+      "id": "15",
+      "nombre": "Patinete eléctrico Xiaomi Mi Scooter Pro 2",
+      "precio": 599.99,
+      "stock": 28,
+      "categoria": "Movilidad",
+      "descripcion": "Patinete eléctrico con autonomía de 45 km y velocidad máxima de 25 km/h."
+    },
+    {
+      "id": "06a7",
+      "nombre": "Taza cafe",
+      "categoria": "Muebles",
+      "descripcion": "Bieeeeeeeeen",
+      "precio": 10,
+      "stock": 78
+    },
+    {
+      "id": "79a3",
+      "nombre": "Steam deck",
+      "categoria": "Electronica",
+      "descripcion": "Consola portatil de videojuegos",
+      "precio": 657,
+      "stock": 24
+    },
+    {
+      "id": "2e69",
+      "nombre": "Cargador ",
+      "categoria": "Electronica",
+      "descripcion": "Cargador samsung 10watts",
+      "precio": 200,
+      "stock": 300
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Yaser López",
+      "email": "yaser.lopez@example.com",
+      "password": "pass1234"
+    },
+    {
+      "id": "2",
+      "name": "María González",
+      "email": "maria.gonzalez@example.com",
+      "password": "secure5678"
+    },
+    {
+      "id": "3",
+      "name": "Carlos Pérez",
+      "email": "carlos.perez@example.com",
+      "password": "clave9012"
+    },
+    {
+      "id": "4",
+      "name": "Ana Torres",
+      "email": "ana.torres@example.com",
+      "password": "mypassword"
+    },
+    {
+      "id": "5",
+      "name": "Luis Ramírez",
+      "email": "luis.ramirez@example.com",
+      "password": "ramirez2025"
+    }
+  ]
+}
