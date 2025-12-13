@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wdth,wght@75..100,300..800&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wdth,wght@75..100,300..800&display=swap");
 
 @import "tailwindcss";
 
@@ -17,9 +17,7 @@
   -moz-osx-font-smoothing: grayscale;
 }
 
-@theme{
-
-
+@theme {
   --font-opensans: "Open Sans", san-serif;
 
   --border: solid white 1px;
@@ -28,32 +26,27 @@
   --animate-ocultarAside: ocultarAside 1s ease forwards;
 
   @keyframes showAside {
-    from{
+    from {
       width: 0%;
       transform: translate(-0%, 0%);
     }
-    to{
+    to {
       width: 20%;
       transform: translate(0%, 0%);
       padding: 0;
-
     }
-    
   }
 
-   @keyframes ocultarAside {
-    from{
+  @keyframes ocultarAside {
+    from {
       width: 20%;
       transform: translate(0%, 0%);
       padding: 0;
     }
-    to{
+    to {
       width: 0%;
       transform: translate(-0%, 0%);
       padding: 16px;
     }
   }
-
 }
-
-

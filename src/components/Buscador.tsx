@@ -23,9 +23,9 @@ export default function Buscador() {
     }
 
     return (
-        <label htmlFor="" className="w-80 flex gap-4 bg-zinc-100 h-14 p-2 pl-4 rounded-2xl">
-            <input type="text" onChange={handleBuscador} className="flex-1 text-black" />
-            <img src="/img/buscador.png" alt="" className="h-[90%]" />
+        <label htmlFor="" className="h-11 flex gap-2 sm:w-[40%] md:gap-4 bg-zinc-100 lg:h-12 p-2 pl-4 rounded-2xl">
+            <input type="text" onChange={handleBuscador} className="w-[90%] text-black" />
+            <img src="/img/buscador.png" alt="" className="w-[10%]" />
         </label>
     )
 }

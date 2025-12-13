@@ -1,5 +1,5 @@
 import { useContext } from "react"
-import { ContextNotificacion } from "./EditarProducto"
+import ContextNotificacion from "./Context/ContextNotificacion"
 
 export default function Notificacion() {
     const context = useContext(ContextNotificacion)

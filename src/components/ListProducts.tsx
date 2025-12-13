@@ -1,5 +1,4 @@
 import { useQuery } from "@tanstack/react-query"
-import { Link } from "react-router-dom"
 import { useSelector } from "react-redux"
 import type { RootState } from "../storage/storage"
 import getProducts from "../Apis/getProducts"
@@ -39,7 +38,7 @@ export default function LitsProducts() {
 
     return (
         <div className="relative">
-            <ul className="grid gap-3 grid-cols-[repeat(auto-fit,minmax(300px,1fr))]">
+            <ul className="grid gap-3 grid-cols-[repeat(auto-fit,minmax(200px,1fr))]">
                 {products.length == 0 ?
                     <p>Productos No disponibles</p>
                     :

@@ -3,9 +3,10 @@ import { useContext, useEffect, useRef } from "react";
 import { useSelector } from "react-redux";
 import type { RootState } from "../storage/storage";
 
-import { ContextNotificacion } from "./EditarProducto";
+import ContextNotificacion from "./Context/ContextNotificacion";
 
 import type { productCambios } from "../Apis/pathProduct";
+import SelectCategorias from "./SelectCategorias";
 
 interface props {
     funcionMutate: ({ id, cambios }: { id: string, cambios: productCambios }) => Promise<void>,
@@ -127,18 +128,7 @@ export default function FormEditar({ funcionMutate }: props) {
             </label>
             <label htmlFor="" className="flex w-full h-8 bg-gray-300 text-black rounded-sm overflow-hidden">
                 <span className="p-2 flex items-center h-full w-50 bg-gray-400 text-sm">Categoria</span>
-                <select name="categoria" id="" className="w-full p-2 py-1">
-                    <option value="Electronica">Electronica</option>
-                    <option value="Audio">Audio</option>
-                    <option value="Electrodomesticos">Electrodomesticos</option>
-                    <option value="Muebles">Muebles</option>
-                    <option value="Fotografia">Fotografia</option>
-                    <option value="Deportes">Deportes</option>
-                    <option value="Movilidad">Movilidad</option>
-                    <option value="Accesorios">Accesorios</option>
-                    <option value="Videojuegos">Videojuegos</option>
-                    <option value="Wearables">Wearables</option>
-                </select>
+                <SelectCategorias />
             </label>
 
             <label htmlFor="" className="items-stretch flex w-full bg-gray-300 text-black rounded-sm overflow-hidden">
